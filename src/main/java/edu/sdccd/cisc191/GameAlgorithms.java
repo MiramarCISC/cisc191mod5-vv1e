@@ -130,6 +130,7 @@ public class GameAlgorithms {
      */
     public static int countConnectedTilesIterative(char[][] map, int startRow, int startCol) {
         int count = 0;
+        // Deques are preferred to Stacks on Java.
         Deque<CellPosition> stack = new ArrayDeque<>();
         stack.push(new CellPosition(startRow, startCol));
 
